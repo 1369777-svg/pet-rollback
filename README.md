@@ -60,11 +60,14 @@
 5. Запушить код в ветку `main`.
 6. **Тест автоматического отката:** изменить в `app.py` строку `healthy = True` на `False`, запушить. Убедиться, что пайплайн упал, но приложение продолжает работать на старой версии (проверить через `curl localhost:5000/health`).
 
+
 ## 📸 Доказательства работы
 
-<img width="1337" height="509" alt="break for rollback demo1" src="https://github.com/user-attachments/assets/487a201e-a5c2-4672-9033-4f41f775c62e" />
-<img width="1336" height="624" alt="break for rollback demo" src="https://github.com/user-attachments/assets/a9115ae2-89f5-4f96-a826-93f6e8301678" />
-https://github.com/1369777-svg/pet-rollback/blob/main/screenshots/Screenshot%20From%202026-12-11%2012-19-04.png
-https://github.com/1369777-svg/pet-rollback/blob/main/screenshots/Screenshot%20From%202026-12-11%2012-26-48.png
+- **Упавший пайплайн и сработавший Rollback:**
+  ![Упавший пайплайн](https://github.com/1369777-svg/pet-rollback/blob/main/screenshots/Screenshot%20From%202026-12-11%2012-19-04.png?raw=true)
 
+- **Успешный пайплайн после починки:**
+  ![Успешный пайплайн](https://github.com/1369777-svg/pet-rollback/blob/main/screenshots/Screenshot%20From%202026-12-11%2012-26-48.png?raw=true)
 
+- **Терминал (сайт жив, работает старая версия):**
+  ![Терминал](https://github.com/1369777-svg/pet-rollback/blob/main/screenshots/Screenshot%20From%202026-12-11%2012-19-04.png?raw=true)
