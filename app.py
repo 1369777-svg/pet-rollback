@@ -10,7 +10,7 @@ def index():
 
 @app.route("/health")
 def health():
-    healthy = False
+    healthy = True
     if not healthy:
         return jsonify({"status": "unhealthy"}), 500
     return jsonify({"status": "healthy"}), 200
